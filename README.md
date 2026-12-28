@@ -45,4 +45,42 @@ To develop an interactive business intelligence dashboard, Sales and Finance Ana
 
   - Insights:
     -  India led with $161.3 million in sales.
-    -  Strong sales also noted in the USA, South Korea, the UK, and Canada.    
+    -  Strong sales also noted in the USA, South Korea, the UK, and Canada.
+
+## Financial Analysis
+
+### Objectives
+
+1. Customer Net Sales Performance Report: Overview of revenue generated from customers.
+2. Market Performance vs. Sales Targets Comparison: Analysis of sales efforts against goals and market conditions.
+3. Yearly Profit and Loss (P&L) Report: Financial performance breakdown for each fiscal year.
+4. Quarterly Profit and Loss (P&L) Comparison: Financial performance trends throughout the year.
+5. Market-Specific Profit and Loss (P&L) Report: Performance breakdown for each market.
+6. Quarterly Gross Margin Percentage (GM%) by Location: Profitability view by geographic area.
+
+### Financial Analysis Reports
+
+#### 1. Customer Net Sales Performance Report
+
+  - Insights: Revenue increased from $87.5 million in 2019 to $598.9 million in 2021 (304.5% growth).
+
+#### 2. Market Performance vs. Sales Targets Comparison
+
+  - Insights: Some markets exceeded their sales targets, while others fell short, providing insights for future strategies.
+    
+#### 3. Yearly Profit and Loss (P&L) Report
+
+  - Insights: Net Sales surged by 204.5% over three years, with efficient cost management maintaining a strong gross margin.
+    
+#### 4. Quarterly Profit and Loss (P&L) Comparison
+
+  - Insights: Significant sales growth in 2021 with stable profit margins despite increased costs.
+
+#### 5. Market-Specific Profit and Loss (P&L) Report
+
+   - Insights: Japan and New Zealand showed the highest profit margins, while Germany had lower margins.
+     
+#### 6. Quarterly Gross Margin Percentage (GM%) by Location
+
+  - Insights: Variations in profit margins by region, aiding in performance assessments and strategic decisions.
+
