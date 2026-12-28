@@ -23,4 +23,11 @@ To develop an interactive business intelligence dashboard, Sales and Finance Ana
 
   1. Top 10 Products with Sales Increase
 
-     - Insights: The top ten products with significant sales increases, including the best-seller "AQ Electron 4 3600 Desktop processor" and "AQ Pen Drive DRC".   
+     - Insights: The top ten products with significant sales increases, including the best-seller "AQ Electron 4 3600 Desktop processor" and "AQ Pen Drive DRC".
+    
+### Division Sales Report
+
+  - Insights:
+    - PCs sales increased from $40.1 million in 2020 to $165.8 million in 2021.
+    - Accessories and peripherals grew from $105.2 million to $338.4 million (321.5% increase).
+    - Networking and storage products surged from $51.4 million to $94.7 million (184.4% increase).
