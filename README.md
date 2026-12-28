@@ -18,3 +18,9 @@ To develop an interactive business intelligence dashboard, Sales and Finance Ana
 3. Top and Bottom 5 Sold Products: Identify the top 5 and bottom 5 products sold by quantity.
 4. New Products in 2021: List new products Atliq started selling in 2021.
 5. Top 5 Sales Countries in 2021: Identify the five countries with the highest sales in 2021.
+
+### Sales Analysis Reports
+
+  1. Top 10 Products with Sales Increase
+
+      Insights: The top ten products with significant sales increases, including the best-seller "AQ Electron 4 3600 Desktop processor" and "AQ Pen Drive DRC".   
